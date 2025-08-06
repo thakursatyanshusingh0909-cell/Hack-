@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Hacked</title>
+  <style>
+    body {
+      background-color: black;
+      color: red;
+      text-align: center;
+      font-size: 3em;
+      font-family: 'Courier New', Courier, monospace;
+      margin-top: 20%;
+    }
+  </style>
+</head>
+<body>
+  <h1>😈 HACKED 😈</h1>
+  <p></p>
+</body>
+</html>
